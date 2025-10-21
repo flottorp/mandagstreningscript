@@ -1,0 +1,4 @@
+eyed3
+pyyaml
+sox
+spotdl==4.2.10
